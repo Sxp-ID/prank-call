@@ -1,0 +1,12 @@
+bs4
+uuid
+rich
+faker
+httpie
+blessed
+urllib3
+requests
+inquirer
+pyshorteners
+fake-useragent
+beautifulsoup4
